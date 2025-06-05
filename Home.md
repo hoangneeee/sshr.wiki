@@ -110,7 +110,7 @@ This project is licensed under the Apache License 2.0 - see the [LICENSE](https:
   <sub>Built with ❤️ by <a href="https://github.com/hoangneeee">hoangneeee</a></sub>
   <br>
   <br>
-  <a href="https://buymeacoffee.com/hoangneee" target="_blank">
+  <a href="https://coff.ee/hoangneee" target="_blank">
     <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" style="width: 88px !important;" >
   </a>
   <br>
