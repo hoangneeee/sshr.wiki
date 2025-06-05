@@ -103,3 +103,22 @@ This project is licensed under the Apache License 2.0 - see the [LICENSE](https:
 
 - Built with [Ratatui](https://github.com/ratatui-org/ratatui) for the TUI interface
 - Inspired by various SSH client tools in the Rust ecosystem
+
+---
+
+<div align="center">
+  <sub>Built with ❤️ by <a href="https://github.com/hoangneeee">hoangneeee</a></sub>
+  <br>
+  <br>
+  <a href="https://buymeacoffee.com/hoangneee" target="_blank">
+    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" style="height: 40px !important;width: 145px !important;" >
+  </a>
+  ☕️
+  <br>
+  <sub>Need help or have questions? 
+    <a href="https://github.com/hoangneeee/sshr/issues">Open an issue</a> or 
+    <a href="https://github.com/hoangneeee/sshr/discussions">start a discussion</a>
+  </sub>
+  <br>
+  <sub>© 2025 SSHR. All rights reserved.</sub>
+</div>
