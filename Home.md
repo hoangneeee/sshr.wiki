@@ -111,9 +111,8 @@ This project is licensed under the Apache License 2.0 - see the [LICENSE](https:
   <br>
   <br>
   <a href="https://buymeacoffee.com/hoangneee" target="_blank">
-    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" style="height: 40px !important;width: 145px !important;" >
+    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" style="width: 88px !important;" >
   </a>
-  ☕️
   <br>
   <sub>Need help or have questions? 
     <a href="https://github.com/hoangneeee/sshr/issues">Open an issue</a> or 
