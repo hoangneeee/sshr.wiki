@@ -38,7 +38,7 @@ brew install sshr
 1. Download the latest release for your system:
 
 ```bash
-# For macOS (Intel)
+# For macOS
 curl -L -O https://github.com/hoangneeee/sshr/releases/download/latest/sshr-x86_64-apple-darwin.tar.gz
 
 # For Linux
